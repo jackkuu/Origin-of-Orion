@@ -1,0 +1,49 @@
+{
+  "name": "ekan",
+  "klass": "Archer",
+  "health": 140,
+  "max_health": 140,
+  "mana": 55,
+  "max_mana": 55,
+  "attack": 43,
+  "xp": 31,
+  "level": 1,
+  "floor": 12,
+  "inventory": [],
+  "potions": {},
+  "materials": {
+    "Crystal Shard": 1,
+    "Mushrooms": 1,
+    "Wooden Stick": 2,
+    "Berries": 2,
+    "Small Gold Nugget": 1,
+    "Herbs": 2,
+    "Small Stone": 2
+  },
+  "gold": 11,
+  "skills": [
+    {
+      "name": "Arrow Shot",
+      "damage": 18,
+      "mana_cost": 0,
+      "Status_effect": null,
+      "effect_duration": 0
+    },
+    {
+      "name": "Multi Shot",
+      "damage": 28,
+      "mana_cost": 8,
+      "Status_effect": "Bleed",
+      "effect_duration": 2
+    }
+  ],
+  "equipment": {
+    "weapon": "Bow",
+    "offhand": null,
+    "armor": "Armor",
+    "helmet": null,
+    "boots": "Boots",
+    "ring": null,
+    "accessory": null
+  }
+}
